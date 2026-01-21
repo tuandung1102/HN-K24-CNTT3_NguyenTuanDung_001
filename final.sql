@@ -179,7 +179,6 @@ DELIMITER ;
 /*==========Phần 6==========*/
 
 DELIMITER //
-
 CREATE PROCEDURE sp_check_payload_status(
     IN p_VehicleID INT,
     OUT p_message VARCHAR(50)
